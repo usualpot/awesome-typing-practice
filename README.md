@@ -32,6 +32,7 @@ A curated list of resources for learning touch typing, building speed, and impro
 |---|---|
 | [TypingClub](https://www.typingclub.com/) | Structured, gamified lessons from home row onward. Popular in schools. |
 | [Typing.com](https://www.typing.com/) | Free beginner-to-advanced curriculum with lessons, tests, and games. |
+| [TypeGuru](https://typeguru.org/) | Free, open-source adaptive touch-typing lessons for English and Russian, with progressive key unlocks and statistics. No sign-up required. |
 | [Ratatype](https://www.ratatype.com/) | Step-by-step tutor with progress tracking and certificates. |
 | [Klava.org](https://klava.org/) | Simple drills for practicing individual keys and combinations, many languages. |
 
