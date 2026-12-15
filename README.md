@@ -41,6 +41,7 @@ A curated list of resources for learning touch typing, building speed, and impro
 |---|---|
 | [typetype](https://typetype.cc/) | Code-mode word lists for 6 programming languages alongside the regular tests. |
 | [SpeedCoder](https://www.speedcoder.net/) | Practice typing real code snippets in many languages. |
+| [Codestroke](https://codestroke.dev/learn/code-typing-drills) | Type short C++, SQL and Python snippets with instant feedback on the first mismatch. |
 | [typing.io](https://typing.io/) | Type through real open-source code, with symbols and indentation. |
 | [Monkeytype](https://monkeytype.com/) | Includes code-language word lists (via language settings). |
 
