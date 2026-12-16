@@ -25,6 +25,7 @@ A curated list of resources for learning touch typing, building speed, and impro
 | [10FastFingers](https://10fastfingers.com/) | Classic one-minute test of common words, available in many languages. |
 | [KeyHero](https://www.keyhero.com/) | Quote-based tests with stats tracking and per-key analysis. |
 | [Typings.gg](https://typings.gg/) | Ultra-minimal, distraction-free typing test. |
+| [Monkeytype Offline](https://github.com/Morteza-NW/monkeytype-offline) | Desktop build of Monkeytype for Windows that runs fully offline: all modes, themes, and saved results, with no account or ads. |
 
 ## Learning to Touch Type
 
