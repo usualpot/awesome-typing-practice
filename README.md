@@ -51,6 +51,7 @@ A curated list of resources for learning touch typing, building speed, and impro
 | [TypeRacer](https://play.typeracer.com/) | Race other people in real time by typing quotes. |
 | [Nitro Type](https://www.nitrotype.com/) | Car-racing typing game, great for kids and casual practice. |
 | [ZType](https://zty.pe/) | Arcade shooter where you destroy enemies by typing words. |
+| [Zombabble](https://zoomygames.com/games/zombabble) | 3D zombie game where you type the word over each zombie before it breaks through your fence. |
 | [Epistory](https://store.steampowered.com/app/398850/Epistory__Typing_Chronicles/) | Atmospheric adventure game played entirely through typing (paid). |
 | [The Typing of the Dead: Overkill](https://store.steampowered.com/app/246580/The_Typing_of_The_Dead_Overkill/) | Zombie shooter where typing is your weapon (paid). |
 
